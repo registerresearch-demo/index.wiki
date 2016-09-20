@@ -2,7 +2,7 @@ Registersearch wiki start page
 
 General information (opens new page)
 
-Search projects by Software
+[projects by software](https://github.com/registerresearch-demo/aaa-index/wiki/Projects-by-software)
 
 Search projects by Register
 
