@@ -2,11 +2,11 @@ Registersearch wiki start page
 
 General information (opens new page)
 
-[projects by software](https://github.com/registerresearch-demo/aaa-index/wiki/Projects-by-software)
+[Projects by Software](https://github.com/registerresearch-demo/aaa-index/wiki/Projects-by-software)
 
-Search projects by Register
+[Projects by Register](https://github.com/registerresearch-demo/aaa-index/wiki/Projects-by-Register)
 
-Search projects by Topic
+[Projects by Topic](https://github.com/registerresearch-demo/aaa-index/wiki/Projects-by-Topic)
 
 sajdasldjas
 asldjkaslkjd
