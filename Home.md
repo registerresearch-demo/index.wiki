@@ -1,5 +1,10 @@
-Registersearch wiki startsidan
+Registersearch wiki start page
 
-Allmän information
-Sök projekt per område
-Sök projekt per 
+General information (opens new page)
+Search projects by Software
+Search projects by Register
+Search projects by Topic
+
+sajdasldjas
+asldjkaslkjd
+alskdjasködjasd
