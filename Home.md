@@ -8,6 +8,7 @@ General information
 
 [Projects by Topic](https://github.com/registerresearch-demo/aaa-index/wiki/Projects-by-Topic)
 
-sajdasldjas
-asldjkaslkjd
-alskdjasködjasd
+Guidelines   
+Contact info   
+something else  
+Whatever     
