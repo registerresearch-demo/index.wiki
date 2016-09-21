@@ -6,7 +6,7 @@
 
 
 # SRSS
-https://gist.github.com/registerresearch-demo/7287651c82e5b67a3e55abfc338b1f25
+[something useful](https://gist.github.com/registerresearch-demo/7287651c82e5b67a3e55abfc338b1f25)
 
 # c
 
