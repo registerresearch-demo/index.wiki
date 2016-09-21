@@ -1,6 +1,6 @@
 Registersearch wiki start page
 
-General information (opens new page)
+General information
 
 [Projects by Software](https://github.com/registerresearch-demo/aaa-index/wiki/Projects-by-software)
 
